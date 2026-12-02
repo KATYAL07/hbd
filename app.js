@@ -250,8 +250,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const secretBtn = document.getElementById('secret-btn');
     if (secretBtn) {
         secretBtn.addEventListener('click', () => {
-            // Replace the URL below with your actual Google Drive link!
-            window.open('https://drive.google.com/file/d/10B_RAO95JplNGUeMiQD367oom12tUkfz/view?usp=sharing', '_blank');
+            window.open('https://drive.google.com/file/d/1Vq80wMvbVUQGacaOy8at_zHA74F2T-bH/view?usp=sharing', '_blank');
         });
     }
 
